@@ -1,0 +1,43 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+background-color: blue;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: 100px;
+
+}
+
+.tarjeta {
+background-color: skyblue;
+border-radius: 15px;
+width: 350px;
+padding: 35px;
+align-items: center;
+justify-content: center;
+text-align: center;
+
+
+}
+
+#titulo{
+color: #fff;
+}
+
+#parrafo{
+    color: #fff;
+}
+
+#numero{
+    background-color: #fff;
+    border: 2px solid #fff;
+    margin-right: 5px;
+}
+
+#boton:hover{
+    background-color: red;
+}
